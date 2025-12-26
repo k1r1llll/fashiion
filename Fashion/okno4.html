@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Store - Детская одежда</title>
+    <link rel="stylesheet" href="css/index.css">
+    <script src="js/okno4.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="o.html" class="logo">Fashion Store</a>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="okno2.html">Женская одежда</a></li>
+                        <li><a href="okno3.html">Мужская одежда</a></li>
+                        <li><a href="okno4.html" class="active">Детская одежда</a></li>
+                        <li><a href="okno5.html">Контакты</a></li>
+                        <li>
+                            <div class="cart-icon" onclick="openCartModal()">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="9" cy="21" r="1"></circle>
+                                    <circle cx="20" cy="21" r="1"></circle>
+                                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                                </svg>
+                                <span class="cart-count">0</span>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Детская коллекция 2025</h1>
+            <p>Яркая и удобная одежда для ваших малышей</p>
+            <a href="#products" class="btn">Смотреть коллекцию</a>
+        </div>
+    </section>
+    
+    <section class="container" id="products">
+        <h2 class="section-title">Для малышей</h2>
+        <div class="products">
+            <!-- Товар 1 -->
+            <div class="product-card" onclick="openModal('modal1')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Комплект для новорожденного</h3>
+                    <p class="product-price">3 499 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Комплект для новорожденного', 3499, 'https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 2 -->
+            <div class="product-card" onclick="openModal('modal2')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Боди с принтом</h3>
+                    <p class="product-price">1 299 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Боди с принтом', 1299, 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 3 -->
+            <div class="product-card" onclick="openModal('modal3')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1598301257984-8aa4d6f4b0bd?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Комбинезон</h3>
+                    <p class="product-price">2 799 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Комбинезон', 2799, 'https://images.unsplash.com/photo-1598301257984-8aa4d6f4b0bd?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 4 -->
+            <div class="product-card" onclick="openModal('modal4')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1604917018138-9ff6e63a9a28?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Пинетки</h3>
+                    <p class="product-price">999 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Пинетки', 999, 'https://images.unsplash.com/photo-1604917018138-9ff6e63a9a28?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="container">
+        <h2 class="section-title">Для детей постарше</h2>
+        <div class="products">
+            <!-- Товар 5 -->
+            <div class="product-card" onclick="openModal('modal5')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1595928645692-9b5b32b07eb8?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Футболка с принтом</h3>
+                    <p class="product-price">1 499 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Футболка с принтом', 1499, 'https://images.unsplash.com/photo-1595928645692-9b5b32b07eb8?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 6 -->
+            <div class="product-card" onclick="openModal('modal6')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1595959183082-7b570b7e08e2?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Джинсы</h3>
+                    <p class="product-price">2 299 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Джинсы', 2299, 'https://images.unsplash.com/photo-1595959183082-7b570b7e08e2?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 7 -->
+            <div class="product-card" onclick="openModal('modal7')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Платье</h3>
+                    <p class="product-price">1 899 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Платье', 1899, 'https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 8 -->
+            <div class="product-card" onclick="openModal('modal8')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1596704017256-9a8a576ad1f4?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Кроссовки</h3>
+                    <p class="product-price">3 299 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Кроссовки', 3299, 'https://images.unsplash.com/photo-1596704017256-9a8a576ad1f4?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Модальные окна товаров -->
+    <!-- Товар 1 - Комплект для новорожденного -->
+    <div id="modal1" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal1')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Комплект для новорожденного</h2>
+                    <p class="product-modal-price">3 499 ₽</p>
+                    <p class="product-modal-description">Мягкий и нежный комплект для новорожденных из 100% хлопка. Включает боди, ползунки и шапочку. Идеально подходит для первых дней жизни малыша.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> 100% хлопок</li>
+                            <li><strong>Цвет:</strong> Голубой/розовый</li>
+                            <li><strong>Размеры:</strong> 56-62</li>
+                            <li><strong>Уход:</strong> Стирка при 40°C</li>
+                            <li><strong>Страна производства:</strong> Россия</li>
+                            <li><strong>В комплекте:</strong> Боди, ползунки, шапочка</li>
+                            <li><strong>Особенности:</strong> Швы наружу, кнопки спереди</li>
+                            <li><strong>Сезон:</strong> Всесезонный</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Комплект для новорожденного', 3499, 'https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 2 - Боди с принтом -->
+    <div id="modal2" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal2')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Боди с принтом</h2>
+                    <p class="product-modal-price">1 299 ₽</p>
+                    <p class="product-modal-description">Удобное боди для малышей с забавным принтом. Изготовлено из мягкого хлопка, не раздражающего нежную кожу ребенка. Кнопки между ножек облегчают смену подгузника.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> 100% хлопок</li>
+                            <li><strong>Цвет:</strong> Белый с принтом</li>
+                            <li><strong>Размеры:</strong> 62-80</li>
+                            <li><strong>Уход:</strong> Стирка при 40°C</li>
+                            <li><strong>Страна производства:</strong> Турция</li>
+                            <li><strong>Тип застежки:</strong> Кнопки</li>
+                            <li><strong>Принт:</strong> Различные варианты</li>
+                            <li><strong>Рукава:</strong> Короткие/длинные</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Боди с принтом', 1299, 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 3 - Комбинезон -->
+    <div id="modal3" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal3')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1598301257984-8aa4d6f4b0bd?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Комбинезон</h2>
+                    <p class="product-modal-price">2 799 ₽</p>
+                    <p class="product-modal-description">Теплый зимний комбинезон для малышей с утеплителем. Защитит ребенка от холода и ветра. Удобные застежки и капюшон с мехом.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> Верх - полиэстер, подкладка - хлопок</li>
+                            <li><strong>Утеплитель:</strong> Холлофайбер 200 г</li>
+                            <li><strong>Размеры:</strong> 68-86</li>
+                            <li><strong>Уход:</strong> Стирка при 30°C</li>
+                            <li><strong>Страна производства:</strong> Беларусь</li>
+                            <li><strong>Температурный режим:</strong> До -20°C</li>
+                            <li><strong>Особенности:</strong> Водоотталкивающая пропитка</li>
+                            <li><strong>Застежка:</strong> Молния + липучки</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Комбинезон', 2799, 'https://images.unsplash.com/photo-1598301257984-8aa4d6f4b0bd?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 4 - Пинетки -->
+    <div id="modal4" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal4')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1604917018138-9ff6e63a9a28?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Пинетки</h2>
+                    <p class="product-modal-price">999 ₽</p>
+                    <p class="product-modal-description">Мягкие вязаные пинетки для новорожденных. Нежные и теплые, идеально подходят для первых шагов малыша дома.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> 100% акрил</li>
+                            <li><strong>Цвет:</strong> Различные варианты</li>
+                            <li><strong>Размеры:</strong> 0-6 мес</li>
+                            <li><strong>Уход:</strong> Ручная стирка</li>
+                            <li><strong>Страна производства:</strong> Россия</li>
+                            <li><strong>Особенности:</strong> Антискользящая подошва</li>
+                            <li><strong>Застежка:</strong> Липучка</li>
+                            <li><strong>Сезон:</strong> Всесезонный</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Пинетки', 999, 'https://images.unsplash.com/photo-1604917018138-9ff6e63a9a28?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 5 - Футболка с принтом -->
+    <div id="modal5" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal5')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1595928645692-9b5b32b07eb8?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Футболка с принтом</h2>
+                    <p class="product-modal-price">1 499 ₽</p>
+                    <p class="product-modal-description">Яркая футболка с забавным принтом для детей. Изготовлена из мягкого хлопка, не вызывает раздражения. Различные варианты принтов для мальчиков и девочек.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> 100% хлопок</li>
+                            <li><strong>Цвет:</strong> Различные варианты</li>
+                            <li><strong>Размеры:</strong> 92-128</li>
+                            <li><strong>Уход:</strong> Стирка при 40°C</li>
+                            <li><strong>Страна производства:</strong> Турция</li>
+                            <li><strong>Рукава:</strong> Короткие</li>
+                            <li><strong>Принт:</strong> Различные варианты</li>
+                            <li><strong>Коллекция:</strong> Лето 2023</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Футболка с принтом', 1499, 'https://images.unsplash.com/photo-1595928645692-9b5b32b07eb8?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 6 - Джинсы -->
+    <div id="modal6" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal6')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1595959183082-7b570b7e08e2?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Джинсы</h2>
+                    <p class="product-modal-price">2 299 ₽</p>
+                    <p class="product-modal-description">Качественные детские джинсы с эластичной резинкой для комфорта. Прочные и удобные, подходят для активных игр.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> Хлопок 98%, эластан 2%</li>
+                            <li><strong>Цвет:</strong> Синий, черный</li>
+                            <li><strong>Размеры:</strong> 92-140</li>
+                            <li><strong>Уход:</strong> Стирка при 30°C</li>
+                            <li><strong>Страна производства:</strong> Китай</li>
+                            <li><strong>Фасон:</strong> Прямые, скинни</li>
+                            <li><strong>Застежка:</strong> Пуговица + молния</li>
+                            <li><strong>Особенности:</strong> Усиленные колени</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Джинсы', 2299, 'https://images.unsplash.com/photo-1595959183082-7b570b7e08e2?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 7 - Платье -->
+    <div id="modal7" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal7')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Платье</h2>
+                    <p class="product-modal-price">1 899 ₽</p>
+                    <p class="product-modal-description">Красивое платье для девочек с оборками и бантом. Идеально подходит для праздников и особых случаев.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> Полиэстер 100%</li>
+                            <li><strong>Цвет:</strong> Розовый, голубой, белый</li>
+                            <li><strong>Размеры:</strong> 92-128</li>
+                            <li><strong>Уход:</strong> Стирка при 30°C</li>
+                            <li><strong>Страна производства:</strong> Россия</li>
+                            <li><strong>Фасон:</strong> С оборками</li>
+                            <li><strong>Декор:</strong> Бант, кружево</li>
+                            <li><strong>Сезон:</strong> Лето</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Платье', 1899, 'https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 8 - Кроссовки -->
+    <div id="modal8" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal8')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1596704017256-9a8a576ad1f4?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Кроссовки</h2>
+                    <p class="product-modal-price">3 299 ₽</p>
+                    <p class="product-modal-description">Удобные детские кроссовки с амортизирующей подошвой. Подходят для активных игр и повседневной носки.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал верха:</strong> Натуральная кожа + текстиль</li>
+                            <li><strong>Цвет:</strong> Различные варианты</li>
+                            <li><strong>Размеры:</strong> 25-32</li>
+                            <li><strong>Подошва:</strong> Резиновая</li>
+                            <li><strong>Страна производства:</strong> Китай</li>
+                            <li><strong>Особенности:</strong> Светоотражающие элементы</li>
+                            <li><strong>Застежка:</strong> Шнуровка + липучка</li>
+                            <li><strong>Стелька:</strong> Анатомическая</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Кроссовки', 3299, 'https://images.unsplash.com/photo-1596704017256-9a8a576ad1f4?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Модальное окно корзины -->
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-header">
+            <h3 class="cart-title">Ваша корзина</h3>
+            <span class="close-cart" onclick="closeCartModal()">&times;</span>
+        </div>
+        <div class="cart-body">
+            <div class="cart-items" id="cartItems">
+                <!-- Товары будут добавляться сюда динамически -->
+                <div class="cart-empty">Ваша корзина пуста</div>
+            </div>
+            <div class="cart-summary">
+                <div class="cart-total">
+                    <span>Итого:</span>
+                    <span id="cartTotal">0 ₽</span>
+                </div>
+                <a href="okno7.html" class="btn">Оформить заказ</a>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Магазин</h3>
+                <ul>
+                    <li><a href="okno6.html">О нас</a></li>
+                   
+                    
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Категории</h3>
+                <ul>
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="okno2.html">Женская одежда</a></li>
+                    <li><a href="okno3.html">Мужская одежда</a></li>
+                    <li><a href="okno4.html">Детская одежда</a></li>
+                    <li><a href="okno5.html">Контакты</a></li>
+                </ul>
+            </div>
+
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li><a href="tel:+78005553535">8 (800) 555-35-35</a></li>
+                        <li><a href="mailto:info@fashionstore.ru">info@fashionstore.ru</a></li>
+                        <li><a href="#">Москва, ул. Примерная, 123</a></li>
+                        <li><a href="#">Режим работы: 10:00 - 22:00</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Подписаться</h3>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">VK</a></li>
+                        <li><a href="#">Telegram</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Fashion Store. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+    
+    
+</body>
+</html>

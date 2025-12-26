@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Store - Оформление заказа</title>
+    <!-- Подключаем стили из главной страницы -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: var(--dark-bg);
+            color: var(--text);
+        }
+        .order-summary {
+            border: 1px solid #333;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            background-color: var(--dark-card);
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: var(--text);
+            font-weight: 600;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            box-sizing: border-box;
+            border-radius: 8px;
+            border: 1px solid #333;
+            background-color: var(--darker-bg);
+            color: var(--text);
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+        .btn {
+            background: var(--accent);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            cursor: pointer;
+            border-radius: 30px;
+            font-size: 18px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            width: 100%;
+            margin-top: 20px;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 71, 87, 0.4);
+        }
+        .btn:disabled {
+            background: #666;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: var(--text);
+        }
+        .order-item {
+            padding: 10px 0;
+            border-bottom: 1px solid #333;
+        }
+        .order-item:last-child {
+            border-bottom: none;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        .message {
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: 500;
+        }
+        .message.success {
+            background-color: rgba(46, 204, 113, 0.2);
+            color: #2ecc71;
+            border: 1px solid rgba(46, 204, 113, 0.3);
+        }
+        .message.error {
+            background-color: rgba(231, 76, 60, 0.2);
+            color: #e74c3c;
+            border: 1px solid rgba(231, 76, 60, 0.3);
+        }
+        .loader {
+            display: none;
+            text-align: center;
+            margin: 20px 0;
+        }
+        .loader::after {
+            content: "";
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            border-top-color: var(--accent);
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        .simple-text {
+            color: var(--text-secondary);
+            text-align: center;
+            margin: 10px 0 30px 0;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Вернуться в магазин</a>
+        <h1>Оформление заказа</h1>
+        
+        <div class="simple-text">
+            Заполните данные ниже и нажмите кнопку "Отправить заказ на почту"
+        </div>
+        
+        <div id="message-container"></div>
+        
+        <div class="order-summary">
+            <h2>Ваш заказ:</h2>
+            <div id="order-items"></div>
+            <div id="order-total"></div>
+        </div>
+        
+        <div class="form-group">
+            <label for="name">Ваше имя *</label>
+            <input type="text" id="name" required placeholder="Иван Иванов">
+        </div>
+        
+        <div class="form-group">
+            <label for="email">Ваш email *</label>
+            <input type="email" id="email" required placeholder="example@mail.ru">
+        </div>
+        
+        <div class="form-group">
+            <label for="comment">Комментарий (необязательно)</label>
+            <textarea id="comment" rows="3" placeholder="Дополнительная информация"></textarea>
+        </div>
+        
+        <div class="loader" id="loader"></div>
+        
+        <button type="button" class="btn" id="send-order">
+            📧 Отправить заказ на почту
+        </button>
+    </div>
+
+    <script>
+        // Получаем корзину из localStorage
+        const cart = JSON.parse(localStorage.getItem('cart')) || [];
+        const orderItems = document.getElementById('order-items');
+        const orderTotal = document.getElementById('order-total');
+        const sendBtn = document.getElementById('send-order');
+        const loader = document.getElementById('loader');
+        const messageContainer = document.getElementById('message-container');
+        
+        // ⚠️ ВАЖНО: ЗАМЕНИ ЭТОТ URL НА СВОЙ FORMSPRREE ENDPOINT!
+        const FORMSPRREE_ENDPOINT = 'https://formspree.io/f/mdaonpja'; // ← ЗАМЕНИ НА СВОЙ
+        
+        // Показать сообщение
+        function showMessage(text, type) {
+            messageContainer.innerHTML = `<div class="message ${type}">${text}</div>`;
+        }
+        
+        // Отображаем товары в заказе
+        function displayOrderItems() {
+            orderItems.innerHTML = '';
+            
+            if (cart.length === 0) {
+                orderItems.innerHTML = '<p>Корзина пуста</p>';
+                sendBtn.disabled = true;
+                sendBtn.textContent = 'Корзина пуста';
+                return;
+            }
+            
+            let total = 0;
+            
+            cart.forEach(item => {
+                const itemTotal = item.price * item.quantity;
+                total += itemTotal;
+                
+                const itemElement = document.createElement('div');
+                itemElement.className = 'order-item';
+                itemElement.innerHTML = `
+                    <p><strong>${item.name}</strong> - ${item.price.toLocaleString()} ₽ × ${item.quantity} = <strong>${itemTotal.toLocaleString()} ₽</strong></p>
+                `;
+                orderItems.appendChild(itemElement);
+            });
+            
+            orderTotal.innerHTML = `<h3>Итого к оплате: ${total.toLocaleString()} ₽</h3>`;
+        }
+        
+        // Обработка нажатия кнопки
+        sendBtn.addEventListener('click', async function() {
+            // Валидация
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const comment = document.getElementById('comment').value.trim();
+            
+            if (!name || !email) {
+                showMessage('Пожалуйста, заполните имя и email', 'error');
+                return;
+            }
+            
+            if (cart.length === 0) {
+                showMessage('Ваша корзина пуста', 'error');
+                return;
+            }
+            
+            // Валидация email
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                showMessage('Пожалуйста, введите корректный email', 'error');
+                return;
+            }
+            
+            // Показываем лоадер
+            loader.style.display = 'block';
+            sendBtn.disabled = true;
+            sendBtn.textContent = 'Отправляем...';
+            
+            try {
+                // Формируем список товаров
+                const itemsList = cart.map(item => 
+                    `• ${item.name} (${item.quantity} шт.) - ${item.price} ₽ = ${item.price * item.quantity} ₽`
+                ).join('\n');
+                
+                const totalAmount = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+                
+                // Текст письма
+                const emailText = `
+НОВЫЙ ЗАКАЗ С САЙТА
+
+👤 Имя: ${name}
+📧 Email: ${email}
+📝 Комментарий: ${comment || "нет"}
+
+🛒 ЗАКАЗАННЫЕ ТОВАРЫ:
+${itemsList}
+
+💰 СУММА ЗАКАЗА: ${totalAmount.toLocaleString()} ₽
+
+📅 Дата: ${new Date().toLocaleString('ru-RU')}
+🆔 Номер заказа: #${Date.now().toString().slice(-6)}
+
+---
+Ожидаем вашей оплаты. После оплаты товар будет отправлен.
+
+С уважением,
+Fashion Store
+                `;
+                
+                // Отправляем через Formspree
+                const formData = new FormData();
+                formData.append('Имя', name);
+                formData.append('Email', email);
+                formData.append('Комментарий', comment || "нет");
+                formData.append('Товары', itemsList);
+                formData.append('Сумма', totalAmount.toLocaleString() + ' ₽');
+                formData.append('Сообщение', emailText);
+                formData.append('_subject', `Заказ от ${name} - ${totalAmount.toLocaleString()} ₽`);
+                formData.append('_replyto', email);
+                
+                const response = await fetch(FORMSPRREE_ENDPOINT, {
+                    method: 'POST',
+                    body: formData,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+                
+                if (response.ok) {
+                    showMessage('✅ Заказ отправлен на почту! Мы свяжемся с вами для оплаты.', 'success');
+                    
+                    // Очищаем корзину через 3 секунды
+                    setTimeout(() => {
+                        localStorage.removeItem('cart');
+                        window.location.href = 'index.html';
+                    }, 3000);
+                } else {
+                    throw new Error('Ошибка отправки');
+                }
+            } catch (error) {
+                console.error('Ошибка:', error);
+                showMessage('❌ Ошибка при отправке. Попробуйте еще раз.', 'error');
+            } finally {
+                loader.style.display = 'none';
+                sendBtn.disabled = false;
+                sendBtn.textContent = '📧 Отправить заказ на почту';
+            }
+        });
+        
+        // Загружаем заказ при старте
+        displayOrderItems();
+        
+        // Отправка по Enter
+        document.querySelectorAll('input, textarea').forEach(input => {
+            input.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                    sendBtn.click();
+                }
+            });
+        });
+    </script>
+</body>
+</html>

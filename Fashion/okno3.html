@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Store - Мужская одежда</title>
+    <link rel="stylesheet" href="css/index.css">
+    <script src="js/okno3.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="o.html" class="logo">Fashion Store</a>
+                <nav>
+                    <ul>
+                        <li><a href="index.html" class="active">Главная</a></li>
+                        <li><a href="okno2.html">Женская одежда</a></li>
+                        <li><a href="okno3.html" class="active">Мужская одежда</a></li>
+                        <li><a href="okno4.html">Детская одежда</a></li>
+                        <li><a href="okno5.html">Контакты</a></li>
+                        <li>
+                            <div class="cart-icon" onclick="openCartModal()">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="9" cy="21" r="1"></circle>
+                                    <circle cx="20" cy="21" r="1"></circle>
+                                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                                </svg>
+                                <span class="cart-count">0</span>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Мужская коллекция 2025</h1>
+            <p>Стильная и качественная мужская одежда для любого случая</p>
+            <a href="#products" class="btn">Смотреть коллекцию</a>
+        </div>
+    </section>
+    
+    <section class="container" id="products">
+        <h2 class="section-title">Костюмы и пиджаки</h2>
+        <div class="products">
+            <!-- Товар 1 -->
+            <div class="product-card" onclick="openModal('modal1')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Классический костюм</h3>
+                    <p class="product-price">15 999 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Классический костюм', 15999, 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 2 -->
+            <div class="product-card" onclick="openModal('modal2')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1539533018447-63fcce2678e4?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Смокинг</h3>
+                    <p class="product-price">18 499 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Смокинг', 18499, 'https://images.unsplash.com/photo-1539533018447-63fcce2678e4?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 3 -->
+            <div class="product-card" onclick="openModal('modal3')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1598033129183-c4f50c736f10?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Пиджак</h3>
+                    <p class="product-price">9 799 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Пиджак', 9799, 'https://images.unsplash.com/photo-1598033129183-c4f50c736f10?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 4 -->
+            <div class="product-card" onclick="openModal('modal4')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Костюм-двойка</h3>
+                    <p class="product-price">12 299 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Костюм-двойка', 12299, 'https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="container">
+        <h2 class="section-title">Повседневная одежда</h2>
+        <div class="products">
+            <!-- Товар 5 -->
+            <div class="product-card" onclick="openModal('modal5')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Джинсы</h3>
+                    <p class="product-price">5 499 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Джинсы', 5499, 'https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 6 -->
+            <div class="product-card" onclick="openModal('modal6')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1541099649105-f69ad21f3246?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Рубашка</h3>
+                    <p class="product-price">3 999 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Рубашка', 3999, 'https://images.unsplash.com/photo-1541099649105-f69ad21f3246?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 7 -->
+            <div class="product-card" onclick="openModal('modal7')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1581044777550-4cfa60707c03?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Свитер</h3>
+                    <p class="product-price">4 799 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Свитер', 4799, 'https://images.unsplash.com/photo-1581044777550-4cfa60707c03?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 8 -->
+            <div class="product-card" onclick="openModal('modal8')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Кроссовки</h3>
+                    <p class="product-price">7 299 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Кроссовки', 7299, 'https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Модальные окна товаров -->
+    <!-- Товар 1 - Классический костюм -->
+    <div id="modal1" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal1')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Классический костюм</h2>
+                    <p class="product-modal-price">15 999 ₽</p>
+                    <p class="product-modal-description">Элегантный классический костюм для деловых встреч и особых случаев. Идеальный крой и качественные материалы обеспечат комфорт и стильный внешний вид.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> Шерсть 90%, эластан 10%</li>
+                            <li><strong>Цвет:</strong> Темно-синий</li>
+                            <li><strong>Размеры:</strong> 44-56</li>
+                            <li><strong>Уход:</strong> Химчистка</li>
+                            <li><strong>Страна производства:</strong> Италия</li>
+                            <li><strong>В комплекте:</strong> Пиджак и брюки</li>
+                            <li><strong>Фасон:</strong> Классический приталенный</li>
+                            <li><strong>Подкладка:</strong> Вискоза 100%</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Классический костюм', 15999, 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 2 - Смокинг -->
+    <div id="modal2" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal2')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1539533018447-63fcce2678e4?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Смокинг</h2>
+                    <p class="product-modal-price">18 499 ₽</p>
+                    <p class="product-modal-description">Роскошный смокинг для особых мероприятий. Изготовлен из высококачественной шерсти с атласными лацканами. Идеальный выбор для свадеб, гала-ужинов и других торжественных событий.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> Шерсть 95%, эластан 5%</li>
+                            <li><strong>Цвет:</strong> Черный</li>
+                            <li><strong>Размеры:</strong> 46-54</li>
+                            <li><strong>Уход:</strong> Только химчистка</li>
+                            <li><strong>Страна производства:</strong> Великобритания</li>
+                            <li><strong>Особенности:</strong> Атласные лацканы, шелковая подкладка</li>
+                            <li><strong>Фурнитура:</strong> Пуговицы-самострелы</li>
+                            <li><strong>В комплекте:</strong> Брюки со стрелками</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Смокинг', 18499, 'https://images.unsplash.com/photo-1539533018447-63fcce2678e4?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 3 - Пиджак -->
+    <div id="modal3" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal3')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1598033129183-c4f50c736f10?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Пиджак</h2>
+                    <p class="product-modal-price">9 799 ₽</p>
+                    <p class="product-modal-description">Стильный мужской пиджак для деловых встреч и повседневной носки. Универсальный предмет гардероба, который можно сочетать с джинсами или классическими брюками.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> Хлопок 70%, полиэстер 30%</li>
+                            <li><strong>Цвет:</strong> Серый</li>
+                            <li><strong>Размеры:</strong> 46-54</li>
+                            <li><strong>Уход:</strong> Химчистка</li>
+                            <li><strong>Страна производства:</strong> Италия</li>
+                            <li><strong>Фасон:</strong> Приталенный</li>
+                            <li><strong>Карманы:</strong> 2 нагрудных, 2 боковых</li>
+                            <li><strong>Застежка:</strong> Однобортная</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Пиджак', 9799, 'https://images.unsplash.com/photo-1598033129183-c4f50c736f10?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 4 - Костюм-двойка -->
+    <div id="modal4" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal4')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Костюм-двойка</h2>
+                    <p class="product-modal-price">12 299 ₽</p>
+                    <p class="product-modal-description">Универсальный костюм-двойка для деловых встреч и повседневной носки. Сочетает в себе комфорт и элегантность, подходит для различных мероприятий.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> Шерсть 80%, полиэстер 20%</li>
+                            <li><strong>Цвет:</strong> Серый меланж</li>
+                            <li><strong>Размеры:</strong> 46-54</li>
+                            <li><strong>Уход:</strong> Химчистка</li>
+                            <li><strong>Страна производства:</strong> Турция</li>
+                            <li><strong>Фасон:</strong> Современный приталенный</li>
+                            <li><strong>В комплекте:</strong> Пиджак и брюки</li>
+                            <li><strong>Особенности:</strong> Усиленные швы, регулируемая талия</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Костюм-двойка', 12299, 'https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 5 - Джинсы -->
+    <div id="modal5" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal5')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Джинсы</h2>
+                    <p class="product-modal-price">5 499 ₽</p>
+                    <p class="product                    <p class="product-modal-description">Качественные мужские джинсы из плотного хлопка с небольшим содержанием эластана для комфортной посадки. Классический прямой крой подходит для любого типа фигуры.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> Хлопок 98%, эластан 2%</li>
+                            <li><strong>Цвет:</strong> Темно-синий</li>
+                            <li><strong>Размеры:</strong> 28-38</li>
+                            <li><strong>Уход:</strong> Машинная стирка при 30°C</li>
+                            <li><strong>Страна производства:</strong> Турция</li>
+                            <li><strong>Фасон:</strong> Прямой</li>
+                            <li><strong>Длина:</strong> 32" (регулируемая)</li>
+                            <li><strong>Особенности:</strong> 5 карманов, металлическая фурнитура</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Джинсы', 5499, 'https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 6 - Рубашка -->
+    <div id="modal6" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal6')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1541099649105-f69ad21f3246?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Рубашка</h2>
+                    <p class="product-modal-price">3 999 ₽</p>
+                    <p class="product-modal-description">Классическая мужская рубашка из хлопка с тонкой полоской. Идеально подходит как для офиса, так и для повседневной носки.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> Хлопок 100%</li>
+                            <li><strong>Цвет:</strong> Голубая полоска</li>
+                            <li><strong>Размеры:</strong> S-XXL</li>
+                            <li><strong>Уход:</strong> Машинная стирка при 40°C</li>
+                            <li><strong>Страна производства:</strong> Россия</li>
+                            <li><strong>Воротник:</strong> Классический</li>
+                            <li><strong>Манжеты:</strong> Однотонные</li>
+                            <li><strong>Застежка:</strong> Пуговицы</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Рубашка', 3999, 'https://images.unsplash.com/photo-1541099649105-f69ad21f3246?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 7 - Свитер -->
+    <div id="modal7" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal7')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1581044777550-4cfa60707c03?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Свитер</h2>
+                    <p class="product-modal-price">4 799 ₽</p>
+                    <p class="product-modal-description">Теплый мужской свитер из высококачественной шерсти. Мягкий и комфортный, идеально подходит для холодного времени года.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> Шерсть 80%, акрил 20%</li>
+                            <li><strong>Цвет:</strong> Серый меланж</li>
+                            <li><strong>Размеры:</strong> S-XXL</li>
+                            <li><strong>Уход:</strong> Ручная стирка при 30°C</li>
+                            <li><strong>Страна производства:</strong> Италия</li>
+                            <li><strong>Фасон:</strong> Оверсайз</li>
+                            <li><strong>Горловина:</strong> Круглая</li>
+                            <li><strong>Узор:</strong> Косы</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Свитер', 4799, 'https://images.unsplash.com/photo-1581044777550-4cfa60707c03?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 8 - Кроссовки -->
+    <div id="modal8" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal8')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Кроссовки</h2>
+                    <p class="product-modal-price">7 299 ₽</p>
+                    <p class="product-modal-description">Стильные мужские кроссовки для повседневной носки. Комфортная подошва и качественные материалы обеспечивают удобство в течение всего дня.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал верха:</strong> Натуральная кожа</li>
+                            <li><strong>Цвет:</strong> Белый/черный</li>
+                            <li><strong>Размеры:</strong> 39-46</li>
+                            <li><strong>Подошва:</strong> Резиновая</li>
+                            <li><strong>Страна производства:</strong> Португалия</li>
+                            <li><strong>Тип:</strong> Повседневные</li>
+                            <li><strong>Особенности:</strong> Амортизирующая стелька</li>
+                            <li><strong>Застежка:</strong> Шнуровка</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Кроссовки', 7299, 'https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Модальное окно корзины -->
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-header">
+            <h3 class="cart-title">Ваша корзина</h3>
+            <span class="close-cart" onclick="closeCartModal()">&times;</span>
+        </div>
+        <div class="cart-body">
+            <div class="cart-items" id="cartItems">
+                <!-- Товары будут добавляться сюда динамически -->
+                <div class="cart-empty">Ваша корзина пуста</div>
+            </div>
+            <div class="cart-summary">
+                <div class="cart-total">
+                    <span>Итого:</span>
+                    <span id="cartTotal">0 ₽</span>
+                </div>
+             <a href="okno7.html" class="btn">Оформить заказ</a>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Магазин</h3>
+                <ul>
+                    <li><a href="okno6.html">О нас</a></li>
+                   
+                    
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Категории</h3>
+                <ul>
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="okno2.html">Женская одежда</a></li>
+                    <li><a href="okno3.html">Мужская одежда</a></li>
+                    <li><a href="okno4.html">Детская одежда</a></li>
+                    <li><a href="okno5.html">Контакты</a></li>
+                </ul>
+            </div>
+
+               
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li><a href="tel:+78005553535">8 (800) 555-35-35</a></li>
+                        <li><a href="mailto:info@fashionstore.ru">info@fashionstore.ru</a></li>
+                        <li><a href="#">Москва, ул. Примерная, 123</a></li>
+                        <li><a href="#">Режим работы: 10:00 - 22:00</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Подписаться</h3>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">VK</a></li>
+                        <li><a href="#">Telegram</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Fashion Store. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+    
+    
+</body>
+</html>

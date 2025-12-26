@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Магазин - Товары</title>
+   <link rel="stylesheet" href="css/index.css">
+   <script src="js/okno8.js"></script>
+</head>
+<body>
+    <h1>Наши товары</h1>
+    
+    <div class="product">
+        <h3>Футболка</h3>
+        <p>Цена: 1500 ₽</p>
+        <button class="btn add-to-cart" data-id="1" data-name="Футболка" data-price="1500">В корзину</button>
+    </div>
+    
+    <div class="product">
+        <h3>Джинсы</h3>
+        <p>Цена: 3500 ₽</p>
+        <button class="btn add-to-cart" data-id="2" data-name="Джинсы" data-price="3500">В корзину</button>
+    </div>
+    
+    <div class="cart">
+        <h2>Корзина</h2>
+        <div id="cart-items"></div>
+        <button id="checkout-btn" class="btn">Оформить заказ</button>
+    </div>
+
+    
+</body>
+</html>

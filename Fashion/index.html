@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Store - Магазин модной одежды</title>
+    <link rel="stylesheet" href="css/index.css">
+    <script src="js/index.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">Fashion Store</a>
+                <nav>
+                    <ul>
+                        <li><a href="index.html" class="active">Главная</a></li>
+                        <li><a href="okno2.html">Женская одежда</a></li>
+                        <li><a href="okno3.html">Мужская одежда</a></li>
+                        <li><a href="okno4.html">Детская одежда</a></li>
+                        <li><a href="okno5.html">Контакты</a></li>
+                        <li>
+                            <div class="header-icons">
+                                <div class="profile-icon" onclick="openAuthModal()">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="12" cy="7" r="4"></circle>
+                                    </svg>
+                                </div>
+                                <div class="cart-icon" onclick="openCartModal()">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="9" cy="21" r="1"></circle>
+                                        <circle cx="20" cy="21" r="1"></circle>
+                                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                                    </svg>
+                                    <span class="cart-count">0</span>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Новая коллекция 2025</h1>
+            <p>Откройте для себя последние тенденции моды</p>
+            <a href="okno2.html" class="btn">Купить сейчас</a>
+        </div>
+    </section>
+    
+    <section class="container">
+        <h2 class="section-title">Популярные товары</h2>
+        <div class="products">
+            <!-- Товар 1 -->
+            <div class="product-card" onclick="openModal('modal1')">
+                <div class="product-image" style="background-image: url('https://avatars.mds.yandex.net/i?id=eee4824ff7645c3e0069ac8d64267927_l-10339875-images-thumbs&n=13')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Вечернее платье</h3>
+                    <p class="product-price">5 999 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Вечернее платье', 5999, 'https://avatars.mds.yandex.net/i?id=eee4824ff7645c3e0069ac8d64267927_l-10339875-images-thumbs&n=13')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 2 -->
+            <div class="product-card" onclick="openModal('modal2')">
+                <div class="product-image" style="background-image: url('https://n.cdn.cdek.shopping/images/shopping/9XmFGDdreacCUBBZ.jpg?v=1')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Джинсы с высокой талией</h3>
+                    <p class="product-price">4 299 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Джинсы с высокой талией', 4299, 'https://n.cdn.cdek.shopping/images/shopping/9XmFGDdreacCUBBZ.jpg?v=1')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 3 -->
+            <div class="product-card" onclick="openModal('modal3')">
+                <div class="product-image" style="background-image: url('https://avatars.mds.yandex.net/i?id=62ec3c81e923db5501ba6f5e84805432fb23fa0c-2466270-images-thumbs&n=13')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Блузка с рюшами</h3>
+                    <p class="product-price">3 599 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Блузка с рюшами', 3599, 'https://avatars.mds.yandex.net/i?id=62ec3c81e923db5501ba6f5e84805432fb23fa0c-2466270-images-thumbs&n=13')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 4 -->
+            <div class="product-card" onclick="openModal('modal4')">
+                <div class="product-image" style="background-image: url('https://avatars.mds.yandex.net/i?id=67be83b514e2e86485be3e68fd4eaf5443974f11-5450165-images-thumbs&n=13')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Кожаная куртка</h3>
+                    <p class="product-price">9 999 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Кожаная куртка', 9999, 'https://avatars.mds.yandex.net/i?id=67be83b514e2e86485be3e68fd4eaf5443974f11-5450165-images-thumbs&n=13')">В корзину</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="container">
+        <h2 class="section-title">Новинки</h2>
+        <div class="products">
+            <!-- Товар 5 -->
+            <div class="product-card" onclick="openModal('modal5')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Свитшот оверсайз</h3>
+                    <p class="product-price">3 799 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Свитшот оверсайз', 3799, 'https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 6 -->
+            <div class="product-card" onclick="openModal('modal6')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Юбка-карандаш</h3>
+                    <p class="product-price">3 899 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Юбка-карандаш', 3899, 'https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 7 -->
+            <div class="product-card" onclick="openModal('modal7')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1598033129183-c4f50c736f10?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Белая рубашка</h3>
+                    <p class="product-price">2 999 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Белая рубашка', 2999, 'https://images.unsplash.com/photo-1598033129183-c4f50c736f10?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 8 -->
+            <div class="product-card" onclick="openModal('modal8')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Кроссовки</h3>
+                    <p class="product-price">6 499 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Кроссовки', 6499, 'https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Модальные окна товаров -->
+    <!-- Товар 1 - Вечернее платье -->
+    <div id="modal1" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal1')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://avatars.mds.yandex.net/i?id=eee4824ff7645c3e0069ac8d64267927_l-10339875-images-thumbs&n=13')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Вечернее платье</h2>
+                    <p class="product-modal-price">5 999 ₽</p>
+                    <p class="product-modal-description">Элегантное вечернее платье для особых случаев. Изготовлено из высококачественного атласа с кружевными вставками. Идеально подходит для вечеринок, свадеб и других торжественных мероприятий.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> Атлас, кружево</li>
+                            <li><strong>Цвет:</strong> Черный</li>
+                            <li><strong>Размеры:</strong> XS, S, M, L, XL</li>
+                            <li><strong>Уход:</strong> Ручная стирка</li>
+                            <li><strong>Страна производства:</strong> Италия</li>
+                            <li><strong>Состав:</strong> 85% полиэстер, 15% эластан</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Вечернее платье', 5999, 'https://avatars.mds.yandex.net/i?id=eee4824ff7645c3e0069ac8d64267927_l-10339875-images-thumbs&n=13')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 2 - Джинсы с высокой талией -->
+    <div id="modal2" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal2')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://n.cdn.cdek.shopping/images/shopping/9XmFGDdreacCUBBZ.jpg?v=1')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Джинсы с высокой талией</h2>
+                    <p class="product-modal-price">4 299 ₽</p>
+                    <p class="product-modal-description">Стильные джинсы с высокой талией, которые подчеркнут вашу фигуру. Удобные и практичные, они станут отличным выбором для повседневной носки.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> 98% хлопок, 2% эластан</li>
+                            <li><strong>Цвет:</strong> Синий</li>
+                            <li><strong>Размеры:</strong> 24-32</li>
+                            <li><strong>Уход:</strong> Машинная стирка при 30°C</li>
+                            <li><strong>Страна производства:</strong> Турция</li>
+                            <li><strong>Фит:</strong> Слим</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Джинсы с высокой талией', 4299, 'https://images.unsplash.com/photo-1541099649105-f69ad21f3246?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 3 - Блузка с рюшами -->
+    <div id="modal3" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal3')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://avatars.mds.yandex.net/i?id=62ec3c81e923db5501ba6f5e84805432fb23fa0c-2466270-images-thumbs&n=13')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Блузка с рюшами</h2>
+                    <p class="product-modal-price">3 599 ₽</p>
+                    <p class="product-modal-description">Женственная блузка с рюшами и изящным воротником. Идеально сочетается с юбками и брюками для создания элегантного образа.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> 100% хлопок</li>
+                            <li><strong>Цвет:</strong> Белый</li>
+                            <li><strong>Размеры:</strong> XS, S, M, L</li>
+                            <li><strong>Уход:</strong> Машинная стирка при 30°C</li>
+                            <li><strong>Страна производства:</strong> Россия</li>
+                            <li><strong>Сезон:</strong> Весна-лето</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Блузка с рюшами', 3599, 'https://images.unsplash.com/photo-1581044777550-4cfa60707c03?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 4 - Кожаная куртка -->
+    <div id="modal4" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal4')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Кожаная куртка</h2>
+                    <p class="product-modal-price">9 999 ₽</p>
+                    <p class="product-modal-description">Стильная кожаная куртка из натуральной кожи. Универсальный предмет гардероба, который подчеркнет ваш образ и добавит ему бунтарского шарма.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> Натуральная кожа</li>
+                            <li><strong>Цвет:</strong> Черный</li>
+                            <li><strong>Размеры:</strong> S, M, L, XL</li>
+                            <li><strong>Уход:</strong> Специальный уход за кожей</li>
+                            <li><strong>Страна производства:</strong> Италия</li>
+                            <li><strong>Фурнитура:</strong> Металлическая</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Кожаная куртка', 9999, 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 5 - Свитшот оверсайз -->
+    <div id="modal5" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal5')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Свитшот оверсайз</h2>
+                    <p class="product-modal-price">3 799 ₽</p>
+                    <p class="product-modal-description">Удобный свитшот оверсайз с модным принтом. Идеально подходит для создания повседневных образов в стиле кэжуал.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал: 80% хлопок, 20% полиэстер</li>
+<li><strong>Цвет:</strong> Серый меланж</li>
+<li><strong>Размеры:</strong> S, M, L, XL</li>
+<li><strong>Уход:</strong> Машинная стирка при 30°C</li>
+<li><strong>Страна производства:</strong> Турция</li>
+<li><strong>Фасон:</strong> Оверсайз</li>
+</ul>
+</div>
+<button class="btn" onclick="addToCart('Свитшот оверсайз', 3799, 'https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+</div>
+</div>
+</div>
+</div><!-- Товар 6 - Юбка-карандаш -->
+<div id="modal6" class="product-modal">
+    <div class="product-modal-content">
+        <span class="product-modal-close" onclick="closeModal('modal6')">&times;</span>
+        <div class="product-modal-body">
+            <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+            <div class="product-modal-info">
+                <h2 class="product-modal-title">Юбка-карандаш</h2>
+                <p class="product-modal-price">3 899 ₽</p>
+                <p class="product-modal-description">Классическая юбка-карандаш, которая подчеркнет вашу фигуру. Идеальный выбор для офиса или деловых встреч.</p>
+                <div class="product-modal-details">
+                    <ul>
+                        <li><strong>Материал:</strong> 65% полиэстер, 30% вискоза, 5% эластан</li>
+                        <li><strong>Цвет:</strong> Черный</li>
+                        <li><strong>Размеры:</strong> 40-48</li>
+                        <li><strong>Уход:</strong> Химчистка</li>
+                        <li><strong>Страна производства:</strong> Россия</li>
+                        <li><strong>Длина:</strong> До колена</li>
+                    </ul>
+                </div>
+                <button class="btn" onclick="addToCart('Юбка-карандаш', 3899, 'https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Товар 7 - Белая рубашка -->
+<div id="modal7" class="product-modal">
+    <div class="product-modal-content">
+        <span class="product-modal-close" onclick="closeModal('modal7')">&times;</span>
+        <div class="product-modal-body">
+            <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1598033129183-c4f50c736f10?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+            <div class="product-modal-info">
+                <h2 class="product-modal-title">Белая рубашка</h2>
+                <p class="product-modal-price">2 999 ₽</p>
+                <p class="product-modal-description">Классическая белая рубашка из хлопка. Универсальный базовый элемент гардероба, который сочетается с любым низом.</p>
+                <div class="product-modal-details">
+                    <ul>
+                        <li><strong>Материал:</strong> 100% хлопок</li>
+                        <li><strong>Цвет:</strong> Белый</li>
+                        <li><strong>Размеры:</strong> XS, S, M, L</li>
+                        <li><strong>Уход:</strong> Машинная стирка при 40°C</li>
+                        <li><strong>Страна производства:</strong> Россия</li>
+                        <li><strong>Воротник:</strong> Классический</li>
+                    </ul>
+                </div>
+                <button class="btn" onclick="addToCart('Белая рубашка', 2999, 'https://images.unsplash.com/photo-1598033129183-c4f50c736f10?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Товар 8 - Кроссовки -->
+<div id="modal8" class="product-modal">
+    <div class="product-modal-content">
+        <span class="product-modal-close" onclick="closeModal('modal8')">&times;</span>
+        <div class="product-modal-body">
+            <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+            <div class="product-modal-info">
+                <h2 class="product-modal-title">Кроссовки</h2>
+                <p class="product-modal-price">6 499 ₽</p>
+                <p class="product-modal-description">Стильные женские кроссовки с удобной колодкой и амортизирующей подошвой. Идеальны для повседневной носки.</p>
+                <div class="product-modal-details">
+                    <ul>
+                        <li><strong>Материал:</strong> Кожа, текстиль</li>
+                        <li><strong>Цвет:</strong> Белый</li>
+                        <li><strong>Размеры:</strong> 35-40</li>
+                        <li><strong>Подошва:</strong> Резиновая</li>
+                        <li><strong>Страна производства:</strong> Китай</li>
+                        <li><strong>Сезон:</strong> Круглогодичные</li>
+                    </ul>
+                </div>
+                <button class="btn" onclick="addToCart('Кроссовки', 6499, 'https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Модальное окно авторизации -->
+<div id="auth-modal" class="auth-modal">
+    <div class="auth-modal-content">
+        <span class="auth-modal-close" onclick="closeAuthModal()">&times;</span>
+        <h2 class="auth-modal-title" id="auth-title">Вход в аккаунт</h2>
+        <div id="auth-message"></div>
+        <div id="auth-form-container">
+            <!-- Форма ввода email -->
+            <form class="auth-form" id="email-form">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Введите ваш email" required>
+                </div>
+                <button type="submit" class="btn" id="send-code-btn">Отправить код</button>
+                <div class="auth-switch">
+                    Нет аккаунта? <a href="#" onclick="showRegisterForm()">Зарегистрироваться</a>
+                </div>
+            </form>
+            
+            <!-- Форма ввода кода -->
+            <form class="auth-form" id="code-form" style="display: none;">
+                <div class="form-group">
+                    <label>Код подтверждения</label>
+                    <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 10px;">
+                        Мы отправили 6-значный код на email: <span id="user-email-display"></span>
+                    </p>
+                    <div class="code-inputs">
+                        <input type="text" class="code-input" maxlength="1" data-index="0" oninput="moveToNext(this)">
+                        <input type="text" class="code-input" maxlength="1" data-index="1" oninput="moveToNext(this)">
+                        <input type="text" class="code-input" maxlength="1" data-index="2" oninput="moveToNext(this)">
+                        <input type="text" class="code-input" maxlength="1" data-index="3" oninput="moveToNext(this)">
+                        <input type="text" class="code-input" maxlength="1" data-index="4" oninput="moveToNext(this)">
+                        <input type="text" class="code-input" maxlength="1" data-index="5" oninput="moveToNext(this)">
+                    </div>
+                </div>
+                <div class="timer" id="timer">
+                    Отправить код повторно через: <span id="countdown">60</span> сек.
+                </div>
+                <div class="resend-code">
+                    <button type="button" id="resend-btn" onclick="resendCode()" disabled>Отправить код повторно</button>
+                </div>
+                <button type="submit" class="btn" id="verify-code-btn">Подтвердить</button>
+                <div class="auth-switch">
+                    <a href="#" onclick="showEmailForm()">Изменить email</a>
+                </div>
+            </form>
+            
+            <!-- Форма регистрации -->
+            <form class="auth-form" id="register-form" style="display: none;">
+                <div class="form-group">
+                    <label for="register-name">Имя</label>
+                    <input type="text" id="register-name" placeholder="Введите ваше имя" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-email">Email</label>
+                    <input type="email" id="register-email" placeholder="Введите ваш email" required>
+                </div>
+                <button type="submit" class="btn">Зарегистрироваться</button>
+                <div class="auth-switch">
+                    Уже есть аккаунт? <a href="#" onclick="showEmailForm()">Войти</a>
+                </div>
+            </form>
+        </div>
+        
+        <!-- Информация о пользователе -->
+        <div id="user-info-container" style="display: none;">
+            <div class="user-info" style="justify-content: center; margin-bottom: 30px;">
+                <div class="user-avatar" id="user-avatar">И</div>
+                <div>
+                    <h3 id="user-display-name">Иван Иванов</h3>
+                    <p id="user-email" style="color: var(--text-secondary);">ivan@example.com</p>
+                </div>
+            </div>
+            <button class="btn logout-btn" onclick="logout()">Выйти</button>
+        </div>
+    </div>
+</div>
+
+<!-- Модальное окно корзины -->
+<div id="cart-modal" class="cart-modal">
+    <div class="cart-header">
+        <h3 class="cart-title">Ваша корзина</h3>
+        <span class="close-cart" onclick="closeCartModal()">&times;</span>
+    </div>
+    <div class="cart-body">
+        <div class="cart-items" id="cart-items">
+            <!-- Товары будут добавляться сюда -->
+            <div class="cart-empty">Ваша корзина пуста</div>
+        </div>
+        <div class="cart-summary">
+            <div class="cart-total">
+                <span>Итого:</span>
+                <span id="cart-total">0 ₽</span>
+            </div>
+            <a href="okno7.html" class="btn">Оформить заказ</a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Магазин</h3>
+                <ul>
+                    <li><a href="okno6.html">О нас</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Категории</h3>
+                <ul>
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="okno2.html">Женская одежда</a></li>
+                    <li><a href="okno3.html">Мужская одежда</a></li>
+                    <li><a href="okno4.html">Детская одежда</a></li>
+                    <li><a href="okno5.html">Контакты</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Контакты</h3>
+                <ul>
+                    <li>Москва, ул. Примерная, 123</li>
+                    <li>+7 (123) 456-78-90</li>
+                    <li>info@fashionstore.ru</li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Подписка</h3>
+                <p>Подпишитесь на наши новости и акции</p>
+                <form>
+                    <input type="email" placeholder="Ваш email" style="padding: 10px; width: 100%; margin: 10px 0; border-radius: 5px; border: 1px solid #333; background: var(--dark-card); color: var(--text);">
+                    <button type="submit" class="btn" style="width: 100%;">Подписаться</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2025 Fashion Store. Все права защищены.</p>
+        </div>
+    </div>
+</footer>
+
+
+</body>
+</html>

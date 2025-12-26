@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Store - Женская одежда</title>
+    <link rel="stylesheet" href="css/index.css">
+    <script src="js/okno2.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="o.html" class="logo">Fashion Store</a>
+                <nav>
+                    <ul>
+                        <li><a href="index.html" class="active">Главная</a></li>
+                        <li><a href="okno2.html" class="active">Женская одежда</a></li>
+                        <li><a href="okno3.html">Мужская одежда</a></li>
+                        <li><a href="okno4.html">Детская одежда</a></li>
+                        <li><a href="okno5.html">Контакты</a></li>
+                        <li>
+                            <div class="cart-icon" onclick="openCartModal()">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="9" cy="21" r="1"></circle>
+                                    <circle cx="20" cy="21" r="1"></circle>
+                                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                                </svg>
+                                <span class="cart-count">0</span>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Женская коллекция 2025</h1>
+            <p>Откройте для себя последние тенденции женской моды</p>
+            <a href="#products" class="btn">Смотреть коллекцию</a>
+        </div>
+    </section>
+    
+    <section class="container" id="products">
+        <h2 class="section-title">Платья</h2>
+        <div class="products">
+            <!-- Товар 1 -->
+            <div class="product-card" onclick="openModal('modal1')">
+                <div class="product-image" style="background-image: url('https://avatars.mds.yandex.net/i?id=eee4824ff7645c3e0069ac8d64267927_l-10339875-images-thumbs&n=13')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Вечернее платье</h3>
+                    <p class="product-price">5 999 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Вечернее платье', 5999, 'https://avatars.mds.yandex.net/i?id=eee4824ff7645c3e0069ac8d64267927_l-10339875-images-thumbs&n=13')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 2 -->
+            <div class="product-card" onclick="openModal('modal2')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Вечернее платье</h3>
+                    <p class="product-price">8 999 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Вечернее платье', 8999, 'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 3 -->
+            <div class="product-card" onclick="openModal('modal3')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Летнее платье</h3>
+                    <p class="product-price">4 299 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Летнее платье', 4299, 'https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 4 -->
+            <div class="product-card" onclick="openModal('modal4')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Повседневное платье</h3>
+                    <p class="product-price">3 799 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Повседневное платье', 3799, 'https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="container">
+        <h2 class="section-title">Верхняя одежда</h2>
+        <div class="products">
+            <!-- Товар 5 -->
+            <div class="product-card" onclick="openModal('modal5')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Кожаная куртка</h3>
+                    <p class="product-price">12 999 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Кожаная куртка', 12999, 'https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 6 -->
+            <div class="product-card" onclick="openModal('modal6')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Тренч</h3>
+                    <p class="product-price">9 499 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Тренч', 9499, 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 7 -->
+            <div class="product-card" onclick="openModal('modal7')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Джинсовая куртка</h3>
+                    <p class="product-price">5 599 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Джинсовая куртка', 5599, 'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+            
+            <!-- Товар 8 -->
+            <div class="product-card" onclick="openModal('modal8')">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Пальто</h3>
+                    <p class="product-price">10 899 ₽</p>
+                    <button class="btn" onclick="event.stopPropagation();addToCart('Пальто', 10899, 'https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">В корзину</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Модальные окна товаров -->
+    <!-- Товар 1 - Коктейльное платье -->
+    <div id="modal1" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal1')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Коктейльное платье</h2>
+                    <p class="product-modal-price">6 499 ₽</p>
+                    <p class="product-modal-description">Элегантное коктейльное платье для вечерних мероприятий. Подчеркивает фигуру и создает женственный образ. Идеально подходит для вечеринок, свиданий и других торжественных случаев.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> Атлас, кружево</li>
+                            <li><strong>Цвет:</strong> Черный</li>
+                            <li><strong>Размеры:</strong> XS, S, M, L</li>
+                            <li><strong>Уход:</strong> Ручная стирка</li>
+                            <li><strong>Страна производства:</strong> Италия</li>
+                            <li><strong>Состав:</strong> 85% полиэстер, 15% эластан</li>
+                            <li><strong>Длина:</strong> Миди</li>
+                            <li><strong>Сезон:</strong> Всесезонное</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Коктейльное платье', 6499, 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 2 - Вечернее платье -->
+    <div id="modal2" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal2')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Вечернее платье</h2>
+                    <p class="product-modal-price">8 999 ₽</p>
+                    <p class="product-modal-description">Роскошное вечернее платье для особых случаев. Изготовлено из высококачественного атласа с кружевными вставками. Идеально подходит для свадеб, выпускных вечеров и других торжественных мероприятий.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> Атлас, шифон</li>
+                            <li><strong>Цвет:</strong> Бордовый</li>
+                            <li><strong>Размеры:</strong> S, M, L</li>
+                            <li><strong>Уход:</strong> Химчистка</li>
+                            <li><strong>Страна производства:</strong> Франция</li>
+                            <li><strong>Состав:</strong> 90% полиэстер, 10% эластан</li>
+                            <li><strong>Длина:</strong> В пол</li>
+                            <li><strong>Особенности:</strong> Застежка на спине</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Вечернее платье', 8999, 'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 3 - Летнее платье -->
+    <div id="modal3" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal3')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Летнее платье</h2>
+                    <p class="product-modal-price">4 299 ₽</p>
+                    <p class="product-modal-description">Легкое и воздушное летнее платье из натурального хлопка. Идеально подходит для жаркой погоды, прогулок по городу и отдыха на природе.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> 100% хлопок</li>
+                            <li><strong>Цвет:</strong> Голубой</li>
+                            <li><strong>Размеры:</strong> XS, S, M, L, XL</li>
+                            <li><strong>Уход:</strong> Машинная стирка при 30°C</li>
+                            <li><strong>Страна производства:</strong> Россия</li>
+                            <li><strong>Длина:</strong> Миди</li>
+                            <li><strong>Фасон:</strong> Свободный</li>
+                            <li><strong>Принт:</strong> Цветочный</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Летнее платье', 4299, 'https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 4 - Повседневное платье -->
+    <div id="modal4" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal4')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Повседневное платье</h2>
+                    <p class="product-modal-price">3 799 ₽</p>
+                    <p class="product-modal-description">Удобное повседневное платье для любого случая. Универсальный фасон, который можно сочетать с различными аксессуарами и обувью.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> Вискоза 70%, полиэстер 30%</li>
+                            <li><strong>Цвет:</strong> Серый</li>
+                            <li><strong>Размеры:</strong> S, M, L</li>
+                            <li><strong>Уход:</strong> Машинная стирка при 40°C</li>
+                            <li><strong>Страна производства:</strong> Турция</li>
+                            <li><strong>Длина:</strong> Миди</li>
+                            <li><strong>Фасон:</strong> Приталенный</li>
+                            <li><strong>Рукава:</strong> Короткие</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Повседневное платье', 3799, 'https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 5 - Кожаная куртка -->
+    <div id="modal5" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal5')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Кожаная куртка</h2>
+                    <p class="product-modal-price">12 999 ₽</p>
+                    <p class="product-modal-description">Стильная кожаная куртка из натуральной кожи. Универсальный предмет гардероба, который подчеркнет ваш образ и добавит ему бунтарского шарма.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> Натуральная кожа</li>
+                            <li><strong>Цвет:</strong> Черный</li>
+                            <li><strong>Размеры:</strong> S, M, L, XL</li>
+                            <li><strong>Уход:</strong> Специальный уход за кожей</li>
+                            <li><strong>Страна производства:</strong> Италия</li>
+                            <li><strong>Фурнитура:</strong> Металлическая</li>
+                            <li><strong>Застежка:</strong> Молния</li>
+                            <li><strong>Карманы:</strong> 2 внешних, 2 внутренних</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Кожаная куртка', 12999, 'https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 6 - Тренч -->
+    <div id="modal6" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal6')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Тренч</h2>
+                    <p class="product-modal-price">9 499 ₽</p>
+                    <p class="product-modal-description">Классический тренч в бежевом цвете - must-have женского гардероба. Идеально подходит для дождливой погоды и прохладных дней.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> Хлопок 65%, полиэстер 35%</li>
+                            <li><strong>Цвет:</strong> Бежевый</li>
+                            <li><strong>Размеры:</strong> S, M, L</li>
+                            <li><strong>Уход:</strong> Химчистка</li>
+                            <li><strong>Страна производства:</strong> Великобритания</li>
+                            <li><strong>Длина:</strong> Миди</li>
+                            <li><strong>Застежка:</strong> Пуговицы</li>
+                            <li><strong>Подкладка:</strong> Съемная</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Тренч', 9499, 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 7 - Джинсовая куртка -->
+    <div id="modal7" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal7')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Джинсовая куртка</h2>
+                    <p class="product-modal-price">5 599 ₽</p>
+                    <p class="product-modal-description">Стильная джинсовая куртка с эффектом потертости. Идеально сочетается с джинсами, платьями и юбками.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> 98% хлопок, 2% эластан</li>
+                            <li><strong>Цвет:</strong> Синий</li>
+                            <li><strong>Размеры:</strong> XS, S, M, L</li>
+                            <li><strong>Уход:</strong> Машинная стирка при 30°C</li>
+                            <li><strong>Страна производства:</strong> Турция</li>
+                            <li><strong>Фасон:</strong> Приталенный</li>
+                            <li><strong>Карманы:</strong> 4 внешних</li>
+                            <li><strong>Застежка:</strong> Молния + пуговицы</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Джинсовая куртка', 5599, 'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Товар 8 - Пальто -->
+    <div id="modal8" class="product-modal">
+        <div class="product-modal-content">
+            <span class="product-modal-close" onclick="closeModal('modal8')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image" style="background-image: url('https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')"></div>
+                <div class="product-modal-info">
+                    <h2 class="product-modal-title">Пальто</h2>
+                    <p class="product-modal-price">10 899 ₽</p>
+                    <p class="product-modal-description">Теплое зимнее пальто с меховым воротником. Отлично защищает от холода и ветра, сохраняя стильный внешний вид.</p>
+                    <div class="product-modal-details">
+                        <ul>
+                            <li><strong>Материал:</strong> Шерсть 80%, полиэстер 20%</li>
+                            <li><strong>Цвет:</strong> Бежевый</li>
+                            <li><strong>Размеры:</strong> S, M, L</li>
+                            <li><strong>Уход:</strong> Химчистка</li>
+                            <li><strong>Страна производства:</strong> Россия</li>
+                            <li><strong>Утеплитель:</strong> Натуральный пух</li>
+                            <li><strong>Воротник:</strong> Меховой (искусственный мех)</li>
+                            <li><strong>Длина:</strong> До колена</li>
+                        </ul>
+                    </div>
+                    <button class="btn" onclick="addToCart('Пальто', 10899, 'https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?ixlib=rb-1.2.1&auto=format&fit=crop&w=634&q=80')">Добавить в корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Модальное окно корзины -->
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-header">
+            <h3 class="cart-title">Ваша корзина</h3>
+            <span class="close-cart" onclick="closeCartModal()">&times;</span>
+        </div>
+        <div class="cart-body">
+            <div class="cart-items" id="cart-items">
+                <!-- Товары будут добавляться сюда -->
+                <div class="cart-empty">Ваша корзина пуста</div>
+            </div>
+            <div class="cart-summary">
+                <div class="cart-total">
+                    <span>Итого:</span>
+                    <span id="cart-total">0 ₽</span>
+                </div>
+               <a href="okno7.html" class="btn">Оформить заказ</a>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Магазин</h3>
+                    <ul>
+                        <li><a href="okno6.html">О нас</a></li>
+     
+                        <li><a href="okno5.html">Контакты</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Категории</h3>
+                    <ul>
+                        <li><a href="index.html" class="active">Главная</a></li>
+                        <li><a href="okno2.html">Женская одежда</a></li>
+                        <li><a href="okno3.html">Мужская одежда</a></li>
+                        <li><a href="okno4.html">Детская одежда</a></li>
+                        <li><a href="okno5.html">Контакты</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li>Москва, ул. Примерная, 123</li>
+                        <li>+7 (123) 456-78-90</li>
+                        <li>info@fashionstore.ru</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Подписка</h3>
+                    <p>Подпишитесь на наши новости и акции</p>
+                    <form>
+                        <input type="email" placeholder="Ваш email" style="padding: 10px; width: 100%; margin: 10px 0; border-radius: 5px; border: 1px solid #333; background: var(--dark-card); color: var(--text);">
+                        <button type="submit" class="btn" style="width: 100%;">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Fashion Store. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
